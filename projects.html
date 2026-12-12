@@ -112,17 +112,17 @@ IF gwa > 3.00 OR failing_count > 0 THEN
     academic_standing = "Disqualified / Non-Graduating"
 ELSE
     IF has_violation == FALSE THEN
-        IF gwa >= 1.00 AND gwa <= 1.20 THEN
+        IF gwa &lt;= 1.00 AND gwa &lt;= 1.20 THEN
             academic_standing = "Summa Cum Laude"
-        ELSE IF gwa <= 1.45 THEN
+        ELSE IF gwa &lt;= 1.45 THEN
             academic_standing = "Magna Cum Laude"
-        ELSE IF gwa <= 1.75 THEN
+        ELSE IF gwa &lt;= 1.75 THEN
             academic_standing = "Cum Laude"
         ELSE
             academic_standing = "Regular Graduation"
         END IF
     ELSE
-        IF gwa >= 1.00 AND gwa <= 1.75 THEN
+        IF gwa >= 1.00 AND gwa &lt;= 1.75 THEN
             academic_standing = "Academic Distinction"
         ELSE
             academic_standing = "Regular Graduation"
@@ -168,13 +168,13 @@ FOR t = 1 TO 12
         SET peak_level = H
     END IF
 
-    IF H < 3 THEN
+    IF H &lt; 3 THEN
         SET status = "NORMAL"
-    ELSE IF H >= 3 AND H < 5 THEN
+    ELSE IF H >= 3 AND H &lt; 5 THEN
         SET status = "ALERT"
         SET rise_rate = H - prev_H
         CALL Log_Rise_Rate(rise_rate)
-    ELSE IF H >= 5 AND H < 7 THEN
+    ELSE IF H >= 5 AND H &lt; 7 THEN
         SET status = "PRE-EVACUATION"
         CALL Sound_Pulsed_Siren()
     ELSE

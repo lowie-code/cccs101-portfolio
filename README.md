@@ -4,7 +4,7 @@
 **Section:** BSCS 1A
 **GitHub repository:** https://github.com/lowie-code/cccs101-portfolio/
 **Live site:** https://lowie-code.github.io/cccs101-portfolio/
-
+**Live demo** https://youtu.be/pLESDUhKkMI
 ## Pages
 
 - index.html: Home page with my name, my Grade Calculator preview, and links to all six sections of my portfolio
